@@ -1,0 +1,2 @@
+source /Users/thakurpaudel/Downloads/libssh/examples/server/build/bootloader/gdbinit/symbols
+source /Users/thakurpaudel/Downloads/libssh/examples/server/build/bootloader/gdbinit/connect
